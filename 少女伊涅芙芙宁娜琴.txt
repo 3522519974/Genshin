@@ -1,0 +1,6 @@
+//作者：Sancai——Tuanzi，特别好用的锄地队伍，少女可以换爱诺其他不变。v0.5
+
+伊涅芙 wait(0.1),e,keypress(e), q, keypress(q),
+哥伦比娅 e,keypress(e),attack,attack(0.3),attack,attack(0.3),q,keypress(q)
+芙宁娜 e,attack,attack(0.3),attack,attack(0.3),q,keypress(q)
+琴 e,keypress(e),keyup(e),wait(0.48),attack(0.2),attack(0.3),wait(0.3),q,keypress(q),wait(0.3)
